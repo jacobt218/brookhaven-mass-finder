@@ -2,10 +2,10 @@
   "Our Lady of the Assumption": {
     "version": 2,
     "pages": {
-      "https://www.olachurch.org": "0c33920f728ecf84f66f33a22cfccad92b92db9b4dbcd0d526041a6d701cae67",
-      "https://www.olachurch.org/mass-times": "f20aa618514cec9102954fa1ff309ac8b37f4d514a046454f8c5641687b20784",
-      "https://www.olachurch.org/liturgy-sacraments": "31118a6d7e49785b441e269f0b287b8088757e19e0ce4763be5c06395564e984",
-      "https://www.olachurch.org/worship-ministries": "0beaee87c90637800856effbf163133f388d301890ffffa8f144f5f653dc41f5"
+      "https://www.olachurch.org": "84145ccb92e52d3d31f4cd7d97f2d2aeb3fc717548d4b0c2c636191a67ba7f07",
+      "https://www.olachurch.org/mass-times": "fe8e152d3d217b5fcb6ab20efb4762ec169a76059adf54a0fa07ef4efb2c3ef5",
+      "https://www.olachurch.org/christmas-masses": "e2385d6f70461366a2297300271c747cf7ecfcaf2ade967c284c084656cbb60f",
+      "https://www.olachurch.org/event-details/healing-mass-with-anointing-of-the-sick": "af6146092e9759da8acc5a3a6f963b829f28c694cbe60e661c0ebc7eb3ac7812"
     }
   },
   "Korean Martyrs": {
@@ -18,16 +18,17 @@
   "Cathedral of Christ the King": {
     "version": 2,
     "pages": {
-      "https://cathedralctk.com": "8b024f8ddd6dbb8ead635302ae19e8c1a921013c6a3a8900a9ab000a94b2ab7f",
-      "https://cathedralctk.com/english-mass-schedule/": "ae77935e4b09697372b4962ce92bcd609737b42a3a57f36b3d1272e8d4ce9e3c"
+      "https://cathedralctk.com": "61ef36d3c609c8a262ef10bef8fcbeca9bbd822b23ab8b47019e069be6f82b05",
+      "https://cathedralctk.com/english-mass-schedule/": "2cfbf4183602b79e8dae2a945a17ebc26e0a5d2358250925c0f8f42918b054aa",
+      "https://cathedralctk.com/advent-schedule/": "4a3dc76453d1f71bba469a1fe2024940dada5404f67df637bc78b983d38ae519"
     }
   },
   "St. Jude the Apostle": {
     "version": 2,
     "pages": {
-      "https://judeatl.com/": "36643fc68dfc9658bf5a6f728bbe77ee774b431db3ff082b50050fd09fbe6b4b",
-      "https://judeatl.com/sacraments/mass-schedule-public/": "cd14d19e8fe16cb3ad044e19d62373868f1cd490e5552a8bcb359319ed0f16de",
-      "https://judeatl.com/sacraments/massintentions/": "93ab430a64fd85cfe7ed78dfbf6dd5bbeda57b3f09441050f352272904f1151b"
+      "https://judeatl.com/": "8313493022a24fb68583b88092b7b1628b5118dc238bd15ba4acd5751f4ed721",
+      "https://judeatl.com/sacraments/mass-schedule-public/": "cab50a7d26544e645d758d5c6158d6af800b5fe092befa7ecb88c014ab5781e6",
+      "https://judeatl.com/sacraments/liturgical-events/bambinellisunday/": "59a05d898d79a75cb178934ee8fe41ddc986d1f04dfd85bbd62c89c08b31a153"
     }
   },
   "Emory University Catholic Center": {
@@ -42,8 +43,8 @@
   "Mary Our Queen": {
     "version": 2,
     "pages": {
-      "https://maryourqueen.com/": "4c001084ec6164dc0cba0644c298e9581c4947941fcc91f36298e05a29f8af81",
-      "https://maryourqueen.com/mass-times/": "6017ce7b29e7756d106de842264899252a18cbc11d50e6806d3e8cc47867cdd6",
+      "https://maryourqueen.com/": "4578b53f3b301f0d420beee4172e4316cb1ad87f7ea3c1e690bf6c230029c5b1",
+      "https://maryourqueen.com/mass-times/": "3e8eecb1234c21a2864a9eb6662c473ee3f4111ea0c5c8ff2e963fc0d272184e",
       "https://maryourqueen.com/schedule-a-mass-intention/": "1b49106d5160d77c02212b9fe9ec1b8933a07961027f44005bf2be8064ba8aa3",
       "https://maryourqueen.com/livestream-2/": "e34bb27a8f8df0dd3a31ae3c10a7b93f6834e711631a49bd810c9009123e3ee5"
     }
@@ -51,16 +52,16 @@
   "Holy Spirit": {
     "version": 2,
     "pages": {
-      "https://www.hsccatl.com": "49b81347a86fdd0d922da52b2b79e488adbd5c8bcd009f276be7c5ec11b93635",
-      "https://www.hsccatl.com/AboutUs/Mass-Times": "85d839a0f91227ea078f1f263a6689564cf6d9dac3fcd414b8b03182e333bbe0",
-      "https://www.hsccatl.com/Calendar/50683": "096e44c89013b86468cd2d6fa0d9fbf80ea97fee41e0b23be836613846d17800",
-      "https://www.hsccatl.com/Calendar/50684": "94b773f0d35f798ee9a44a47e49c44e49465a4023fb7d0fa47c109d8414c13e3"
+      "https://www.hsccatl.com": "6631cbd79c8824af0d9030e2970e7edad1780cba2dd28fd31c3664dbdd557d22",
+      "https://www.hsccatl.com/AboutUs/Mass-Times": "cfe45dbb3bae41fa34b0affb6096f50e630c5f47c50bc63645073464d02cc972",
+      "https://www.hsccatl.com/Calendar/50688": "f4be4dc373b01b77d78b633cc6d127ed49fcdc0c53992cf4a3241230cf25cf53",
+      "https://www.hsccatl.com/Calendar/50690": "02b0ec4e0dfdc9424d6ceb94479f954ecb688a7dd2cc9547024908e175e2aef4"
     }
   },
   "Holy Family": {
     "version": 2,
     "pages": {
-      "https://www.holyfamilycc.org": "077447efcd43660f5d08a5f57fee93ea80631db320b26ba5bd75894e6c47d9dc",
+      "https://www.holyfamilycc.org": "8e0c66af8547a7ab7b15c57beb40ce8056a575d719197908e86409cce37eb621",
       "https://www.holyfamilycc.org/mass-times": "cfa4a0f611d4ac497342cc84a1514c32a12a01ac50f3073cfdc2b64dacfb1b42",
       "https://www.holyfamilycc.org/sacraments": "ea703003055de9321e49837a9e28f6d683a2b4f0f6e28a90a3676eb019ff9f05"
     }
@@ -68,25 +69,24 @@
   "St. Brigid": {
     "version": 2,
     "pages": {
-      "https://saintbrigid.org/": "7ec745699ce32e0cd4f027adbd360092fe67bf3167e0580ad5150e206138b69f",
+      "https://saintbrigid.org/": "5f1dfc9b8272cd92f8fb78401e43ef16fc4ddde0f419f4207341e1c03fc2c7da",
       "https://saintbrigid.org/mass-times": "2e67650060065aa3c80440cd212095ad261d282e13baf1b35d28a999c709e100",
       "https://saintbrigid.org/mass-times/": "2e67650060065aa3c80440cd212095ad261d282e13baf1b35d28a999c709e100",
-      "https://saintbrigid.org/sacraments/baptism/infant-baptism/": "c6dd1e60824a6580c87cfd090402a50370d8d13ce1c31011a4cf82fcc45f8096"
+      "https://saintbrigid.org/sacraments/baptism/infant-baptism/": "d9abe2231573f9afa3930a0e903525d8758ceabd887e66fad0eb42c16c273217"
     }
   },
   "St. Patrick": {
     "version": 2,
     "pages": {
-      "https://stpatricksga.org/": "b6988b164e5ceee50f969c166bff65cf9c044b93a538954f0502c32479b6da84",
-      "https://stpatricksga.org/parish-news/2379/": "974b58b3cf9562d0a721ec6a43006c506c402c14978475890cd1eebe3389f8c2",
+      "https://stpatricksga.org/": "44ad1d5a6bb4d82fbb5576955bbdc86fa875aea94650a2e14881ca808550fe15",
       "https://stpatricksga.org/church-schedule/": "f9cef0b7d062b3246be06c35138a9577383e41314b09d1a92ad9293be11ab867"
     }
   },
   "Basilica of the Sacred Heart": {
     "version": 2,
     "pages": {
-      "https://sacredheartatlanta.org/": "3d329568ba6a45d96eee4461ac9c21fc104aa1dac8dd02da38428a3a23630326",
-      "https://sacredheartatlanta.org/mass-times/": "d32d4463a18abdd39825d072d148556400015109f2abcad09f537b87fc39cfea",
+      "https://sacredheartatlanta.org/": "b9e0196ad0e5a383435da7c961f221125d3eba85ed83a89fbe88d85ae71811a3",
+      "https://sacredheartatlanta.org/mass-times/": "e478d4d0e4e07c5bac9014db2eeed2fd051656e127076a7c78e1edf8af99651c",
       "https://sacredheartatlanta.org/mass-intentions/": "f14d8faf4a2d140acc361deaa6a807de513c843afb38e00c7a3663ccbaedac06",
       "https://sacredheartatlanta.org/sacrament-certificate-request/": "fdd5fbc0c3d8d959c960565c725a15daad2b6bca97719353e31924dd10f6e2dc"
     }
@@ -111,26 +111,26 @@
   "Sts. Peter and Paul": {
     "version": 2,
     "pages": {
-      "https://www.ssppatl.org": "940b8eda91deb5b853e0577e714557c5aa39c094c1ad5e643117df39c297553f",
+      "https://www.ssppatl.org": "fef8d6118ff8a05276e8a47f1acbaf6a32f0b41f189e0be76e3847832bdb14ae",
       "https://www.ssppatl.org/sacraments": "0ec6c770d01d1ca6023b87c22239f95017df0586e74900b7ee87347c64f7d9c7"
     }
   },
   "Shrine of the Immaculate Conception": {
     "version": 2,
     "pages": {
-      "https://www.catholicshrineatlanta.org": "a42719fea26d9d4727d03227c22e8b17707c4b2d2b868d3be268eb219d12766b",
-      "https://www.catholicshrineatlanta.org/online-mass": "ec65ce418518ca36f6fd98ad6b4cb1b522d0000afd3d5051d4933210b056d0ca",
-      "https://www.catholicshrineatlanta.org/liturgy-and-worship": "2b85e04f62c61b0d42d2251cb05f366d22192461d0b5d2b9c4437ba0f565ea22",
-      "https://www.catholicshrineatlanta.org/sacraments": "502f8d1059916a27e289baa709ec4f962681cb5db3e79e66e4225bae5e94c2b9"
+      "https://www.catholicshrineatlanta.org": "e40f2e64548113db35e72ba364d30544a7ac942e3ba6b2aef47d8f2bd9a335de",
+      "https://www.catholicshrineatlanta.org/online-mass": "12ffb02f57cf84392f912c575cdc53188d1daed6da28cd0ba64bfdd433670002",
+      "https://www.catholicshrineatlanta.org/liturgy-and-worship": "d3da2544fc678a6d512ffe0378c31640944738239c4ff702dc8bcca48805130f",
+      "https://www.catholicshrineatlanta.org/sacraments": "71a5d78b2e7273d1b593a6a28aa10b2c75beadeb0cb3ce19612b202e5efaf7b0"
     }
   },
   "St. Andrew": {
     "version": 2,
     "pages": {
-      "https://www.standrewcatholic.org": "35c954c6f027b02dd4c6f9bb81f045f26a65400689fe4e4c6e5f8e7c63512f20",
-      "https://www.standrewcatholic.org/christmas": "069f696f44c9c59f13ea156b743aee7180f2242f225b84ab9e9250a5504b7706",
-      "https://www.standrewcatholic.org/mass-times-and-adoration---horario-de-misas": "909813cfc5e9c5e9542599b52a65351aa2fb7265ab650c34049fb38cd2d52655",
-      "https://www.standrewcatholic.org/mass-times-popup": "83a159cd08bfee5d09ac9f810e107259e36c6e5c6ef680b771958491db12f2ca"
+      "https://www.standrewcatholic.org": "cf4bc56b42da3a1f4eee36dfc5e3493cfdea9f999df67fdac687384f2a9209a5",
+      "https://www.standrewcatholic.org/christmas": "30517647488e3f49eca2df310d2aceb04c4702937c08661c226a5fe652fece63",
+      "https://www.standrewcatholic.org/mass-times-and-adoration---horario-de-misas": "89482e1b522275d852a40a134cfed59df88922472b697d53ac96a4a7b6c6d520",
+      "https://www.standrewcatholic.org/mass-times-popup": "1f86928712c405c75279e880de5c0b8d162904876a9dc6546ce8180bf2e24b71"
     }
   },
   "St. Stephen the Martyr": {
@@ -158,8 +158,8 @@
   "St. Peter Chanel": {
     "version": 2,
     "pages": {
-      "https://www.stpeterchanel.org": "b47e071f843047d86f2c93a1145729a4367979bc9fd3f1ed95dcc1cba8fbc2dd",
-      "https://www.stpeterchanel.org/mass-confessions": "f3134871102b1fae9d0c5eec286af3360407c657153bd20cb59148621ad7a061",
+      "https://www.stpeterchanel.org": "4ef7893f2ef391eba740f1d5ecf91e69e3646b8acd931bbb43b323e19011d156",
+      "https://www.stpeterchanel.org/mass-confessions": "8fd7e2879f7540f344c902d6a214aa11f5e7a5bdb2f2700159906c36657427f4",
       "https://www.stpeterchanel.org/posts/scheduledfunerals": "14e8d45bf560ef71945648084df27ab78fbfd52b7767c40ebe40708cb07ecab3",
       "https://www.stpeterchanel.org/sacraments": "aa93c0dee0dd5ebc5bca4c49a052a65c2f978172101659733b7e1652a578cf71"
     }
@@ -167,22 +167,30 @@
   "St. Benedict": {
     "version": 2,
     "pages": {
-      "https://stbenedict.net/": "b08b12dce89657e50a40ff960f42f9f02670436d5243cf1f6ce2d4831fd7fb64",
+      "https://stbenedict.net/": "1216e89aa1faa2bb60c7198c479e27492df5d3a4c5d32fc0d41410c69a429b2c",
       "https://stbenedict.net/mass-times/": "398e285bffa709a7c68d28ed99dbbcd47bec366b73a5e6d7efed3686604411e5",
-      "https://stbenedict.net/mass-intentions/": "c23168cb59e96745b9c00a5417d6abfcf873c8cfa1abf11b13cd15cabc44d357",
+      "https://stbenedict.net/mass-intentions/": "fa3c03cf6f6e6ec310558ef0c00f183e11641a888ca154f363ee73412dbd51f0",
       "https://stbenedict.net/sacraments/": "0962d11bbd5d56194c4f433a58d65e74f7521b80f0428abf9744ac1331ec66d2"
     }
   },
   "St. Monica": {
     "version": 2,
     "pages": {
-      "https://saintmonicas.com/": "239343fc5fb137aee3ba99f3812a40af2a2fe0025a2101f5111af368dfddb2f7",
+      "https://saintmonicas.com/": "ed6772a373a29a7ab46ebba7427764ea090f1dcb1ba6ebc563975d4ab991fbe1",
       "https://saintmonicas.com/mass-times/": "e171ce124b02f26afb32201084922b8390d817588b10750ca46d2f973a0480e7",
       "https://saintmonicas.com/faith-formation/adult-faith-formation/fr-tran-explains-the-latin-mass/": "47d3de8c0e70d1dc975fced8f62602a675164dcb8c05787b23c2e102ecd39802",
       "https://saintmonicas.com/resources/mass-intentions/": "80307ae0c5ebc9f645a8e4b748cdd5a1ceb66ad5f300727918c00d7142b0097b"
     }
   },
-  "St. Thomas Aquinas": "6ceb159ebf6b4052a0d49dd8212431142916ed88d3149a8cf632caa5677c136a",
+  "St. Thomas Aquinas": {
+    "version": 2,
+    "pages": {
+      "https://sta.org/": "b0df1592431d904e0ad2d0c533201da0bfeae37f54b1fd0eea80b1a6335292d6",
+      "https://sta.org/mass-times": "65bff34ffee3820218bb3fab303e8d9f2a60f7d86e34844432da2dd182749e1e",
+      "https://sta.org/mass-times/": "65bff34ffee3820218bb3fab303e8d9f2a60f7d86e34844432da2dd182749e1e",
+      "https://sta.org/mass-livestream/": "38d662c6eea60d69f6ce7f19c6cd87a681b4d0265e310be14407a819a6608247"
+    }
+  },
   "St. Marguerite d’Youville": {
     "version": 2,
     "pages": {
@@ -193,32 +201,33 @@
   "Transfiguration": {
     "version": 2,
     "pages": {
-      "https://transfiguration.com/": "8ca750ac2ac54bae043bff94d762219b97d6199565cececb2e019ea1305c0fc7",
-      "https://transfiguration.com/mass-times/": "aac9988f6d4b164490833b48be01af5d0cdcb66c2751e618ed364b00c9e78feb",
-      "https://transfiguration.com/news/christmas-mass-times-2026/": "737bc6e51eec3d8ddb4dfd813629ff8061a60abf05dced1782fb82b46ba53978",
+      "https://transfiguration.com/": "0c383c7881afce4c8012927f5fe7315deae6440bab07d567f8be416d66d91b59",
+      "https://transfiguration.com/mass-times/": "ee353e6ec28dbda0a40e8a2280113b503076109b94a4e2715dd759a5b5626f42",
+      "https://transfiguration.com/news/christmas-mass-times-2026/": "622d5a1bb1e14fe9f8259fb1c9b85090c7d3328c9c7bc4c95bc706ab057b68a0",
       "https://transfiguration.com/emergency-procedures-during-mass/": "34d9600f17a7ce4954b89721f02abd4eecb9761bd83ae09842ba12582c20b543"
     }
   },
   "St. Andrew Kim": {
     "version": 2,
     "pages": {
-      "https://www.sakc.org": "07dd15038e23ed8d35180f05f11aae417b43f53448f6e6fe87ff55a61130a245"
+      "https://www.sakc.org": "1bd86604b7a3e20b9061e24dfa6a84c1701834790ebd9a77b4b098654a8bf894"
     }
   },
   "St. Lawrence": {
     "version": 2,
     "pages": {
-      "https://www.saintlaw.org": "6914ea7b40e88242f67f7fc7059bd69542c70340a175627c1d0435ef0877ad6c",
+      "https://www.saintlaw.org": "4027f4d55ca1f92fea01d21d84f67b2222f3a0ad53d8b9b4165914e27bc9e368",
       "https://www.saintlaw.org/masstimes": "2a44cf34cf0722d28d7987ac2bfcd38edade2b26af18d2d5485b06f81073425e",
-      "https://www.saintlaw.org/new-page-2": "f52bc778f2293a09f958e90003b3fdfc8594fdd1b773a0278581c1e1e6dd84fe"
+      "https://www.saintlaw.org/advent/christmas-schedule": "19dc21cde3c002158966fdd35bb4dda7d523ce3993f71ea8b9ebe2d3a5ada669",
+      "https://www.saintlaw.org/new-page-2": "d43c07cedfa01a7b46df723b126b37c4c9da44780ba60012d74e6c7045c0717d"
     }
   },
   "All Saints": {
     "version": 2,
     "pages": {
-      "https://allsaintsdunwoody.org/": "ba7ca1eee5f7bc108fa0fecc06b7ee6ab55bb0f64b2aa02232759d81d4759d7e",
-      "https://allsaintsdunwoody.org/worship/mass-times/": "200efc47ae9821b9ca345d8c3009ff1a46ce5122ce1d722ef3a3a6e2c247eca7",
-      "https://allsaintsdunwoody.org/about-us/calendar/": "cb23b5e21ad93f5e3361a1395e9c97412dc4d71361446e46c292d9bf8fcd74b0"
+      "https://allsaintsdunwoody.org/": "a449d00137e3c95d5bfa7efc62e7c172a83ff4b66efc515ed10f233845844b65",
+      "https://allsaintsdunwoody.org/worship/mass-times/": "da80e6c0e590d16fba8428dfee3e9823d26a8b7c6bfc8d505de7360a6793758e",
+      "https://allsaintsdunwoody.org/about-us/calendar/": "b4bc2f2c262c79c121a4abe050e349b87f4a553bc44ba85018b3ec7cc418a4c6"
     }
   },
   "St. Ann": {
